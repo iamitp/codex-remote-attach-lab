@@ -10,7 +10,7 @@ Remote, Codex desktop/app-server, and Codex product direction.
 ## Sequence
 
 1. Publish this repo publicly.
-2. Replace `[PUBLIC_REPO_URL]` placeholders in this folder.
+2. Use `https://github.com/iamitp/codex-remote-attach-lab` as the public anchor.
 3. Comment on the relevant `openai/codex` issue or discussion with the GitHub
    draft.
 4. Post the X thread with one or two highly relevant tags, not a pile-on.

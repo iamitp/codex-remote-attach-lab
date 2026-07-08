@@ -1,6 +1,6 @@
 # LinkedIn Post Draft
 
-Replace `[PUBLIC_REPO_URL]` before posting.
+Public repo: https://github.com/iamitp/codex-remote-attach-lab
 
 ---
 
@@ -42,9 +42,9 @@ The point is not that this little script fixes the whole product. The point is
 the contract it demonstrates: remote clients should render state from attachment
 evidence, not from a generic spinner or stale thread row.
 
-Repo: [PUBLIC_REPO_URL]
+Repo: https://github.com/iamitp/codex-remote-attach-lab
 
-Technical note: [PUBLIC_REPO_URL]/blob/main/docs/openai-note.md
+Technical note: https://github.com/iamitp/codex-remote-attach-lab/blob/main/docs/openai-note.md
 
 I am not opening an unsolicited PR because the Codex contributing guide says
 external code contributions are by invitation only. But if the OpenAI Codex team

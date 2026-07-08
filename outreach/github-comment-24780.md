@@ -4,7 +4,7 @@ I hit a related Codex Remote failure class and built a small conformance-style
 artifact that may help separate "thread list/indexing" bugs from the broader
 remote attachment contract.
 
-Repo: [PUBLIC_REPO_URL]
+Repo: https://github.com/iamitp/codex-remote-attach-lab
 
 This is not a claim that #24780 has the same root cause. This issue looks
 specifically tied to custom-provider history enumeration. The thing I wanted to

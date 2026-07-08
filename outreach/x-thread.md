@@ -1,6 +1,6 @@
 # X Thread Draft
 
-Replace `[PUBLIC_REPO_URL]` before posting.
+Public repo: https://github.com/iamitp/codex-remote-attach-lab
 
 Tag only `@OpenAIDevs` and `@Dimillian` in the first pass. If the thread lands,
 reply later with a short pointer to `@ajambrosino` or `@embirico`; do not tag
@@ -30,9 +30,9 @@ This is not a request for a magic spinner. It is a protocol/client contract: ren
 
 ---
 
-Repo: [PUBLIC_REPO_URL]
+Repo: https://github.com/iamitp/codex-remote-attach-lab
 
-Technical note: [PUBLIC_REPO_URL]/blob/main/docs/openai-note.md
+Technical note: https://github.com/iamitp/codex-remote-attach-lab/blob/main/docs/openai-note.md
 
 I can turn it into app-server diagnostics/docs/tests if the Codex team wants that path.
 

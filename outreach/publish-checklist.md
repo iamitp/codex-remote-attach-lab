@@ -25,7 +25,7 @@ Expected public URL:
 https://github.com/iamitp/codex-remote-attach-lab
 ```
 
-After the URL exists, replace all `[PUBLIC_REPO_URL]` placeholders:
+After the URL exists, confirm no stale placeholders remain:
 
 ```bash
 rg -n "\\[PUBLIC_REPO_URL\\]" outreach docs README.md

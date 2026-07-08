@@ -28,7 +28,7 @@ I safely do next?
 I built a small Codex Remote Attach Lab around the public `codex app-server`
 protocol:
 
-[PUBLIC_REPO_URL]
+https://github.com/iamitp/codex-remote-attach-lab
 
 It performs the app-server initialize handshake, checks `thread/loaded/list` and
 `thread/list`, optionally probes `thread/resume`, and classifies observed state
@@ -37,7 +37,7 @@ Stale Mirror, or Offline.
 
 The technical note is here:
 
-[PUBLIC_REPO_URL]/blob/main/docs/openai-note.md
+https://github.com/iamitp/codex-remote-attach-lab/blob/main/docs/openai-note.md
 
 I am not treating this as an unsolicited PR; I saw the Codex contribution
 guidance. The useful contribution is the diagnosis and contract. If the team
