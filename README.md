@@ -17,6 +17,7 @@ portable attachment classifier on the public `codex app-server` protocol.
 - A technical note for OpenAI in `docs/openai-note.md`.
 - A concrete upstream/product patch plan in `docs/patch-plan.md`.
 - Verification notes in `docs/verification.md`.
+- Outreach drafts in `outreach/` for GitHub, X, LinkedIn, and direct email/DM.
 
 ## Quickstart
 

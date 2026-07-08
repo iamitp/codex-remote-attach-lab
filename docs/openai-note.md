@@ -6,6 +6,11 @@ I use Codex heavily across macOS, iPhone, iPad, and more than one machine. The
 biggest friction is not the model or the coding loop. It is the remote
 attachment contract.
 
+OpenAI's own framing is the right one: Codex Remote is a way to continue and
+steer active work from another device, and the phone should act as the control
+plane rather than a tiny terminal. A control plane needs a truthful attachment
+state.
+
 When I come back from phone lock/unlock, app backgrounding, a network hiccup, or
 a host switch, Codex can feel like it is vaguely "reconnecting" rather than
 confidently attached to the same live job. The user cannot always tell whether
@@ -61,6 +66,10 @@ The default probe is read-only and does not start model turns.
 The useful idea is not the script itself. The useful idea is the contract: every
 remote client should render state from attachment evidence, not from a generic
 spinner or a stale thread row.
+
+This is intentionally not an unsolicited PR against the product client. The
+external package is a conformance/reference artifact that could become
+app-server diagnostics, docs, or tests if that path is useful to the Codex team.
 
 ## Proposed Fix
 
