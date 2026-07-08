@@ -1,0 +1,19 @@
+{
+  "name": "codex-remote-attach-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Probe and reference contract for Codex remote reconnect and attachment truth states.",
+  "scripts": {
+    "schema": "codex app-server generate-json-schema --out schemas-current",
+    "probe": "node scripts/codex-remote-attach-lab.mjs probe",
+    "synthetic": "node scripts/codex-remote-attach-lab.mjs synthetic",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "ws": "^8.21.0"
+  }
+}
